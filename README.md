@@ -1,48 +1,35 @@
-# 📄 Image to PDF Converter — Easy CV BD | ছবি থেকে PDF কনভার্টার অনলাইন
+# ছবি থেকে PDF বানান অনলাইনে — Image to PDF Converter Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+সার্টিফিকেট, নোট বা আবেদনের ডকুমেন্টের একাধিক ছবি এক ফাইলে পাঠাতে Easy CV BD-এর **Image to PDF converter** ব্যবহার করুন। এক বা একাধিক JPG, PNG ও WEBP ছবি সাজিয়ে পরিষ্কার A4 PDF তৈরি হয় — মোবাইল থেকেও, ওয়াটারমার্ক ছাড়াই।
 
-**Convert JPG/PNG images to PDF online** with the Easy CV BD tool — for Bangladesh job, admission and document submission.
+👉 **[ছবি থেকে PDF তৈরি করুন](https://easycvbd.com/tools/image-to-pdf.php)**
 
-**Easy CV BD টুল দিয়ে অনলাইনে JPG/PNG ছবি PDF-এ রূপান্তর করুন** — বাংলাদেশে চাকরি, ভর্তি ও ডকুমেন্ট জমার জন্য।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **একাধিক ছবি এক PDF-এ** — যত খুশি ছবি যোগ করে একটি ফাইল বানানো যায়
+- **ক্রম সাজানো** — তীর চিহ্ন বা drag করে কোন ছবি কোন পেজে থাকবে ঠিক করা যায়
+- **পেজ সাইজ ও মার্জিন** — A4সহ পছন্দের সাইজ ও মার্জিন নির্ধারণ
+- **অটো ওরিয়েন্টেশন** — ছবির দিক অনুযায়ী পেজ নিজে থেকে সাজে
+- **Preview** — download-এর আগে PDF কেমন দেখাবে যাচাই করা যায়
 
-## 🔗 Links / লিংক
+## কোথায় কাজে লাগে
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/image-to-pdf.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+চাকরির আবেদনে সার্টিফিকেট ও ডকুমেন্ট পাঠানো, বিশ্ববিদ্যালয় ভর্তির কাগজপত্র, নোট ও অ্যাসাইনমেন্ট জমা দেওয়া — যেখানেই ছবির বদলে PDF চাওয়া হয়।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| JPG/PNG image to PDF | JPG/PNG ছবি থেকে PDF |
-| Multiple images, one PDF | একাধিক ছবি, এক PDF |
-| Download-ready PDF | ডাউনলোড-রেডি PDF |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. এক বা একাধিক JPG, PNG বা WEBP ছবি সিলেক্ট করুন।
+2. ছবির ক্রম, পেজ সাইজ ও মার্জিন ঠিক করুন।
+3. Preview দেখে **Download PDF** করুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📤 Upload images in order. / ক্রম অনুযায়ী ছবি আপলোড করুন।
-3. 📄 Convert and download PDF. / রূপান্তর করে PDF ডাউনলোড করুন।
+**মোবাইলে ছবি থেকে PDF হবে?**
+হ্যাঁ, মোবাইল ও কম্পিউটার দুটোতেই তৈরি করা যায়।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**PDF থেকে আবার ছবি লাগলে?**
+[PDF to Image Converter](https://easycvbd.com/tools/pdf-to-image.php) ব্যবহার করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`image to pdf converter` · `jpg to pdf bangladesh` · `ছবি থেকে PDF` · `ইমেজ টু PDF` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Multiple images? | একাধিক ছবি হবে কি? | ✅ Yes, upload in order. / হ্যাঁ, ক্রমে আপলোড করুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — image to PDF, CV ও document tools: [easycvbd.com](https://easycvbd.com/)*
